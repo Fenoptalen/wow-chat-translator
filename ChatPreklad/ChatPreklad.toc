@@ -1,0 +1,18 @@
+## Interface: 16001
+## Version: 1.0.0
+## Title: Chat Translator
+## Notes: Prekladá chat z party, raidu, instancie, whisperov a /say (ru, de, es, pt, fr -> en) podľa slovníka. Príkaz: /preklad
+## SavedVariables: ChatPrekladDB
+Dict_en.lua
+Dict_ru.lua
+Dict_de.lua
+Dict_es.lua
+Dict_pt.lua
+Dict_fr.lua
+Gen_en.lua
+Gen_ru.lua
+Gen_de.lua
+Gen_es.lua
+Gen_pt.lua
+Gen_fr.lua
+Core.lua

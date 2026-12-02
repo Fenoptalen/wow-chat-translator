@@ -1,0 +1,9 @@
+Chat Translator - WoW Forever addon (ru/de/es/pt/fr -> en)
+
+Dictionary data used in Gen_*.lua:
+- OpenRussian.org via github.com/Badestrand/russian-dictionary - CC BY-SA 4.0
+- Ding German-English dictionary, Frank Richter, TU Chemnitz - GPL 2.0 or later
+- FreeDict spa-eng, por-eng, fra-eng (freedict.org) - GPL
+- wordfreq word frequency lists, Robyn Speer - data CC BY-SA 4.0
+
+Because of these sources, this addon is distributed under GPL-3.0 (dictionary data keeps its own licenses).
